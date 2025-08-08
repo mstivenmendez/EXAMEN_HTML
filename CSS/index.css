@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.contenido1{
+    background-image: url(../IMAGENES/portada.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100vw;
+    height: 70vh;
+}
+.contenido2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    background:
+    linear-gradient(to top , white, rgba(0, 0, 255, 0.459))
+}
+.ingreso{
+    margin-top: 30px;
+    background-color: blue;
+    color: white;
+    padding: 10px 40px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+.registro{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    padding: 10px 40px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+.numero{
+    text-decoration: none;
+}

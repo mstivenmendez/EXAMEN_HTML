@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media (min-width: 360px) {
+
+    .grande{
+        height: 100%;
+    }
+    .todo{
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+    }
+    .arriba {
+        display: flex;
+        background-color: blue;
+        width: 100vw;
+        height: 20px;
+    }
+
+    .contenido_arriba1 {
+        display: flex;
+    }
+    .contenido_arriba1 h1{
+        color: white;
+        font-size: 20px;
+    }
+
+    .contenido_arriba2 {
+        width: 50vh;
+        display: flex;
+        justify-content: flex-end;
+        align-items: flex-end;
+    }
+
+    .contenido_arriba2 i {
+        color: white;
+        font-size: 20px;
+    }
+    .guion{
+        margin-top: 40px;
+        margin-left: 20px;
+        font-size: 40px;
+        text-decoration: none;
+    }
+    .todo h1{
+        font-size: 20px;
+        margin: 25px;
+        margin-top: 40px;
+        margin-bottom: 40px;
+        text-align: center;
+    }
+    .input{
+        display: flex;
+        margin-left: 25px;
+        margin-right: 25px;
+        gap: 30px;
+        flex-direction: column;
+        width: 100vw;
+    }
+    input{
+        border-radius: 10px;
+        padding: 10px 45px;
+        width: 80vw;
+    }
+    .ingreso{
+        margin-top: 40px;
+        border-radius: 15px;
+        padding: 10px 45px;
+        width: 80vw;
+        margin-left: 25px;
+        color: black;
+        text-align: center;
+        text-decoration: none;
+        border: 1px solid black;
+    }
+    .linea{
+        margin-top: 40px;
+        width: 100vw;
+        height: 1px;
+        background-color: black;
+    }
+    .texto{
+        width: 100%;
+        text-align: center;
+    }
+    .iconos{
+        margin-top: 40px;
+        display: flex;
+        width: 100vw;
+        gap: 20px;
+        padding: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+}
